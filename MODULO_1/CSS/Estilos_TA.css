@@ -1,0 +1,294 @@
+.tablero{
+    position: relative;/*position relativa*/
+    border: 3px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 640px;/*width ancho*/
+    height: 640px;/*height alto*/
+    left: 50px;
+    top: 50px;
+}
+.fichas_1{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 0px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 0px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_2{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 160px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 0;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_3{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 320px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 0px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_4{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 480px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 0;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_5{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 80px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 80px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_6{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 240px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 80px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_7{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 400px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 80px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_8{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 560px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 80px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_9{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 0px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 160px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_10{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 160px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 160px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_11{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 320px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 160px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_12{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 480px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 160px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_13{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(0, 0, 0);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 80px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 240px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_14{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 240px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 240px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_15{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 400px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 240px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_16{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 560px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 240px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}.fichas_17{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 0px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 320px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_18{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 160px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 320px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_19{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 320px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 320px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_20{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 480px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 320px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_21{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 80px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 400px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_22{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 240px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 400px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_23{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 400px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 400px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_24{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 560px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 400px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}.fichas_25{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 0px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 480px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_26{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 160px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 480px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_27{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 320px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 480px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_28{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 480px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 480px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_29{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 80px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 560px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_30{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 240px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 560px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_31{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 400px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 560px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}
+.fichas_32{
+    position: absolute;/*position absoluta*/
+    border: 0px solid rgb(3, 2, 2);/*Borde es de 3px de ancho y solido*/
+    width: 80px;/*width ancho*/
+    height: 80px;/*height alto*/
+    top: 560px;/*top desplaza un elemento hacia abajo desde su borde superior de referencia*/
+    left: 560px;/*left desplaza un elemento hacia la derecha desde su borde izquierdo de referencia*/
+    background-color: rgb(0, 0, 0);
+}

@@ -1,0 +1,16 @@
+.padre {
+    border: 3px solid #2563eb;
+    background-color: #EFF6FF;
+    padding: 20px;
+    width: 400px;
+    height: 200px;
+}
+
+.hijo {
+    border: 2px dashed #F97316;
+    background-color: #fff7ed;
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    margin: 10px;
+}
